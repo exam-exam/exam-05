@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">experiment5b</string>
+    <string-array name="berth_preferences">
+        <item>Lower Berth</item>
+        <item>Middle Berth</item>
+        <item>Upper Berth</item>
+        <item>Side Lower</item>
+        <item>Side Upper</item>
+        <item>No Preference</item>
+    </string-array>
+</resources>
